@@ -44,8 +44,28 @@ author_profile: true
 .paper-flex .paper-text {
   flex: 1;
 }
+.paper-figure {
+  flex: 0 0 260px;
+  margin: 0;
+  text-align: center;
+}
+.paper-figure figcaption {
+  margin-top: 0.3em;
+  font-size: 0.75em;
+  color: #888;
+}
+@media (max-width: 700px) {
+  .paper-flex {
+    flex-direction: column;
+  }
+  .paper-figure {
+    flex-basis: auto;
+    width: 100%;
+    max-width: 420px;
+  }
+}
 .paper-flex img {
-  width: 240px;
+  width: 100%;
   border-radius: 4px;
   border: 1px solid #eee;
   cursor: pointer;
@@ -90,6 +110,8 @@ author_profile: true
 <div class="section-heading">Publications</div>
 
 <div class="paper">
+<div class="paper-flex">
+<div class="paper-text">
       <div class="paper-title">🌻 <a href="https://www.sciencedirect.com/science/article/pii/S0272775726000774" target="_blank">Information for Vision: Experimental Evidence on Nudging Low-income Students to Wear Eyeglasses</a> <a href="/files/papers/eyeglasses.pdf" target="_blank" style="font-size:0.85em; font-weight:normal; color:#2a7ae2;">[PDF]</a></div>
       <div class="paper-authors"><a href="https://sites.google.com/view/jiushengzhu">Jiusheng Zhu</a>, <a href="https://sites.google.com/view/andyxinjiezhang">Xinjie Zhang</a>, <strong>Zoey Yu Zhao</strong>, <a href="https://xiaoyangye.github.io/">Xiaoyang Ye</a>.</div>
       <div class="paper-venue">Economics of Education Review, 2026.</div>
@@ -100,8 +122,16 @@ author_profile: true
     </p>
   </details>
 </div>
+<figure class="paper-figure">
+  <img src="/images/research/eyeglasses_fig4.png" alt="Total net benefits across take-up rates" title="Click to enlarge">
+  <figcaption>Total net benefits across take-up rates</figcaption>
+</figure>
+</div>
+</div>
 
 <div class="paper">
+<div class="paper-flex">
+<div class="paper-text">
       <div class="paper-title">🌻 <a href="https://www.sciencedirect.com/science/article/pii/S1049007824000058" target="_blank">The Long-term Influence of Education Resources Allocation on the Migration: Evidence from the China's Rural School Consolidation Policy</a> <a href="/files/papers/school_consolidation.pdf" target="_blank" style="font-size:0.85em; font-weight:normal; color:#2a7ae2;">[PDF]</a></div>
       <div class="paper-authors"><strong>Zoey Yu Zhao</strong>, Hui Du, Rui Li, Guangsu Zhou.</div>
       <div class="paper-venue">Journal of Asian Economics, 2024.</div>
@@ -111,6 +141,12 @@ author_profile: true
     The experiences of student life can have lasting impacts on an individual's future outcomes. We take the policy of the Rural Primary School Consolidation Program (RPSCP) in 2001 as a quasi-natural experiment, and comprehensively examine the long-term impact of this policy on students' migration decisions in the future. We find that the RPSCP policy has a persisting negative impact on rural students' future migration, with a more pronounced effect among girls and younger students. Mechanism analysis suggests that the RPSCP can hinder the process of human capital accumulation, thereby reducing the likelihood of migration. Further investigation highlights that school consolidation not only affects students' career choices, but also has a profound impact on household registration conversion and settlement intentions in other regions.
     </p>
   </details>
+</div>
+<figure class="paper-figure">
+  <img src="/images/research/school_consolidation_fig5.png" alt="Heterogeneity by pre-policy school stock" title="Click to enlarge">
+  <figcaption>Heterogeneity by pre-policy school stock</figcaption>
+</figure>
+</div>
 </div>
 
 <div class="section-heading">Working Papers</div>
@@ -142,11 +178,13 @@ author_profile: true
   <div class="paper-authors">with <a href="https://gabe-lade.github.io/">Gabriel Lade</a> and <a href="https://sites.google.com/view/seungkilee/home">Seungki Lee</a>.</div>
 </div>
 
+{% comment %} Dormant project, hidden for now.
 <div class="paper">
   <div class="paper-title">🌱 Demystifying College Costs Through Behavioral Nudges: Experimental Evidence from China</div>
   <div class="paper-authors">with <a href="https://xiaoyangye.github.io/">Xiaoyang Ye</a>, Qiuxiang Wu, and <a href="https://marsal.umich.edu/directory/faculty-staff/stephen-l-desjardins">Stephen DesJardins</a>.</div>
   <div style="margin-top: 0.3em; font-size: 0.9em; color: #666;">RCT ID: AEARCTR-0012304</div>
 </div>
+{% endcomment %}
 
 <div class="lightbox-overlay" id="lightbox" onclick="this.classList.remove('active')">
   <img id="lightbox-img" src="" alt="">
