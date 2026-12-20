@@ -131,7 +131,7 @@ atom_feed:
 
 # SEO Related
 google_site_verification :
-bing_site_verification   :
+bing_site_verification   : 5E8F281732ADC8CD7407AA9127ABAAA7
 alexa_site_verification  :
 yandex_site_verification :
 
@@ -192,6 +192,16 @@ exclude:
   - README
   - tmp
   - vendor
+  # Template tools and notes: keep them out of the live site and search results
+  - AGENTS.md
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - scripts
+  - docker-compose.yaml
+  - _config_docker.yml
 keep_files:
   - .git
   - .svn
@@ -237,6 +247,11 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # Search-engine verification files: keep them out of the sitemap
+  - scope:
+      path: "google711b54d1b0fadd90.html"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
