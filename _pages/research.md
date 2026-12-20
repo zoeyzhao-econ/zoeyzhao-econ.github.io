@@ -152,8 +152,15 @@ author_profile: true
 <div class="section-heading">Working Papers</div>
 
 <div class="paper">
-  <div class="paper-title">🌸 Culture, Gender, and the Response to Local Labor Demand</div>
+  <div class="paper-title">🌸 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7801918" target="_blank">Culture, Gender, and the Response to Local Labor Demand: Evidence from Indonesia</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7801918" target="_blank" style="font-size:0.85em; font-weight:normal; color:#2a7ae2;">[SSRN]</a></div>
   <div class="paper-authors">with <a href="https://www.yaowang.info/">Yao Wang</a>.</div>
+  <div class="paper-venue">Under review.</div>
+  <details style="margin-top: 0.5em;">
+    <summary>Abstract</summary>
+    <p style="text-align: justify; margin-top: 0.5em; color: #555;">
+    Do historically rooted gender norms shape who gains employment when local labor demand rises? Using Indonesia Family Life Survey panel data, district-level shift-share labor-demand shocks, and ancestral institutions from the Ethnographic Atlas, we find no evidence of a gender difference in the average employment response. This average masks a cultural gradient: women's employment response to a one standard-deviation demand shock falls 0.4 percentage points relative to men's with each standard deviation of ancestral female disadvantage. In more patriarchal groups, rising demand raises men's employment but not women's. The gradient appears concentrated where new work is within reach.
+    </p>
+  </details>
 </div>
 
 <div class="paper">
