@@ -143,7 +143,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "/images/og-preview.jpg"
+og_image                 : "og-preview.jpg" # file name only; the theme adds /images/
 og_description           : "Research, CV, and teaching. Ph.D. student in Applied Economics at The Ohio State University."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -151,6 +151,10 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://scholar.google.com/citations?user=ljGxdp0AAAAJ"
+    - "https://orcid.org/0009-0001-0804-3991"
+    - "https://www.linkedin.com/in/zoeyzhao112358"
+    - "https://github.com/zoeyzhao-econ"
 
 
 # Analytics
